@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://elizebot.xyz">elizebot.xyz</a> ·
-  <a href="https://github.com/0xElizeBot/ElizeOS">GitHub</a> ·
+  <a href="https://github.com/0xElizeBotEVM/ElizeOS">GitHub</a> ·
   <a href="https://x.com/0xElizeBot">@0xElizeBot</a> ·
   <a href="https://t.me/ElizeChat">Telegram</a> ·
   <a href="https://elizebot.xyz/docs">Docs</a>
@@ -121,7 +121,6 @@ This repo is public documentation and a small example client. It is here so trad
 
 - Desk: [elizebot.xyz](https://elizebot.xyz)
 - Docs: [elizebot.xyz/docs](https://elizebot.xyz/docs) · MCP: [elizebot.xyz/docs/mcp](https://elizebot.xyz/docs/mcp)
-- GitHub: [github.com/0xElizeBot/ElizeOS](https://github.com/0xElizeBot/ElizeOS)
 - X: [@0xElizeBot](https://x.com/0xElizeBot)
 - Community: [t.me/ElizeChat](https://t.me/ElizeChat)
 
