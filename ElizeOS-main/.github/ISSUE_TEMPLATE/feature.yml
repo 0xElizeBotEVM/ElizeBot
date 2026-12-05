@@ -1,0 +1,46 @@
+name: Feature request
+description: Propose something the desk or this repo should add.
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        We read every idea. The best ones get built. You can also post in [ElizeChat](https://t.me/ElizeChat).
+
+        Please do not attach keys, seed phrases, or marketing pitches.
+  - type: textarea
+    id: idea
+    attributes:
+      label: The idea
+      description: What do you want, in one short paragraph?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it matters
+      description: What problem does this solve for you as a trader or a builder?
+    validations:
+      required: true
+  - type: textarea
+    id: shape
+    attributes:
+      label: How it should work
+      description: Optional. Sketch the flow, the screen, or the MCP tool you have in mind.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Agents and chat
+        - Ticket and orders (including split take profit)
+        - Guardrails and risk
+        - Paper mode
+        - Live Hyperliquid
+        - MCP / builders
+        - Docs and this repository
+        - Community
+        - Other
+    validations:
+      required: true

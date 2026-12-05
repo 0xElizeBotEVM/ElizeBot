@@ -1,0 +1,15 @@
+{
+  "name": "elize-mcp-client-example",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Minimal TypeScript client for the Elize Bot read-only MCP server.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "start": "npx --yes tsx src/index.ts",
+    "list": "npx --yes tsx src/index.ts tools"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

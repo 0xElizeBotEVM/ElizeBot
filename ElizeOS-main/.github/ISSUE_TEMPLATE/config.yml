@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Elize Chat
+    url: https://t.me/ElizeChat
+    about: Talk with the team, share ideas, and report bugs in the community chat.
+  - name: Product docs
+    url: https://elizebot.xyz/docs
+    about: Official desk documentation, including the MCP server guide.
+  - name: Security advisory
+    url: https://github.com/0xElizeBot/ElizeOS/security/advisories/new
+    about: Report a vulnerability privately. Do not open a public issue.

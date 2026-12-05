@@ -1,0 +1,59 @@
+name: Bug report
+description: Something on the desk, the docs, or the MCP example is broken.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting it. We read every report.
+
+        Please **never** paste a seed phrase, a private key, an MCP key (`elz_ro_…`), a session cookie, or a full `.env` file.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where did this happen?
+      options:
+        - Desk (elizebot.xyz)
+        - Paper mode
+        - Live Hyperliquid order
+        - MCP server (/api/mcp)
+        - Docs
+        - This repository (example client or typo)
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you saw, in plain language.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Numbered steps, with no secrets.
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser or client
+      description: For example Chrome 131, Safari on iOS, Claude Desktop, Cursor.
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else?
+      description: Screenshots help. Redact addresses and keys if you need to.

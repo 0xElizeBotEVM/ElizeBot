@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "elize": {
+      "url": "https://elizebot.xyz/api/mcp",
+      "headers": {
+        "Authorization": "Bearer elz_ro_your_key_here"
+      }
+    }
+  }
+}

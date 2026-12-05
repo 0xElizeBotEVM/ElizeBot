@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "elize": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://elizebot.xyz/api/mcp",
+        "--header",
+        "Authorization:Bearer ${ELIZE_MCP_KEY}"
+      ],
+      "env": {
+        "ELIZE_MCP_KEY": "elz_ro_your_key_here"
+      }
+    }
+  }
+}
